@@ -1,0 +1,787 @@
+{
+  "Albania": [
+    "2nd Division - Group B",
+    "1st Division",
+    "Superliga",
+    "2nd Division - Group A",
+    "Cup",
+    "Super Cup",
+    "2nd Division - Play-offs"
+  ],
+  "Algeria": [
+    "Ligue 1",
+    "Ligue 2",
+    "Coupe Nationale",
+    "Super Cup",
+    "U21 League 1",
+    "Coupe de la Ligue"
+  ],
+  "Angola": [
+    "Girabola",
+    "Super Cup"
+  ],
+  "Argentina": [
+    "Primera B Metropolitana",
+    "Primera Nacional",
+    "Primera C",
+    "Primera D",
+    "Torneo Federal A",
+    "Liga Profesional Argentina",
+    "Copa Argentina",
+    "Trofeo de Campeones de la Superliga",
+    "Copa de la Superliga",
+    "Super Copa",
+    "Reserve League",
+    "Copa de la Liga Profesional",
+    "Torneo Promocional Amateur",
+    "Super Copa International"
+  ],
+  "Armenia": [
+    "First League",
+    "Premier League",
+    "Super Cup",
+    "Cup"
+  ],
+  "Australia": [
+    "A-League",
+    "Brisbane Premier League",
+    "Northern Territory Premier League",
+    "Northern NSW NPL",
+    "Capital Territory NPL",
+    "A-League Women",
+    "New South Wales NPL",
+    "South Australia NPL",
+    "Victoria NPL",
+    "Western Australia NPL",
+    "Queensland NPL",
+    "Tasmania NPL",
+    "Queensland Premier League",
+    "South Australia State League 1",
+    "New South Wales NPL 2",
+    "Victoria NPL 2",
+    "Australia Cup",
+    "NNSW League 1",
+    "Tasmania Northern Championship",
+    "Capital Territory NPL 2",
+    "Tasmania Southern Championship",
+    "Western Australia State League 1",
+    "Australian Championship",
+    "Victoria Premier League 2",
+    "Npl Nsw U20"
+  ],
+  "Austria": [
+    "Cup",
+    "2. Liga",
+    "Bundesliga",
+    "Regionalliga - Mitte",
+    "Regionalliga - Ost",
+    "Regionalliga - West",
+    "Landesliga - Burgenland",
+    "Landesliga - Karnten",
+    "Landesliga - Niederosterreich",
+    "Landesliga - Oberosterreich",
+    "Landesliga - Salzburg",
+    "Landesliga - Steiermark",
+    "Landesliga - Tirol",
+    "Landesliga - Vorarlbergliga",
+    "Landesliga - Wien",
+    "Frauenliga",
+    "Regionalliga - Tirol",
+    "Regionalliga - Salzburg"
+  ],
+  "Azerbaijan": [
+    "Premyer Liqa",
+    "Birinci Dasta",
+    "Cup"
+  ],
+  "Bahrain": [
+    "Premier League",
+    "Federation Cup",
+    "King's Cup",
+    "Super Cup"
+  ],
+  "Bangladesh": [
+    "Premier League",
+    "Federation Cup"
+  ],
+  "Belarus": [
+    "Premier League",
+    "1. Division",
+    "2. Division",
+    "Coppa",
+    "Reserve League",
+    "Super Cup"
+  ],
+  "Belgium": [
+    "Jupiler Pro League",
+    "Super Cup",
+    "Challenger Pro League",
+    "Super League Women",
+    "Second Amateur Division - VFV A",
+    "Second Amateur Division - VFV B",
+    "Third Amateur Division - VFV A",
+    "Third Amateur Division - VFV B",
+    "Cup",
+    "Second Amateur Division - ACFF",
+    "Provincial - Antwerpen",
+    "Provincial - Brabant VFV",
+    "Provincial - Hainaut",
+    "Provincial - Liege",
+    "Provincial - Limburg",
+    "Provincial - Luxembourg",
+    "Provincial - Namur",
+    "Provincial - Oost-Vlaanderen",
+    "Provincial - West-Vlaanderen",
+    "First Amateur Division",
+    "Reserve Pro League",
+    "Third Amateur Division - ACFF A",
+    "Third Amateur Division - ACFF B",
+    "Provincial - Brabant ACFF",
+    "Provincial - Play-offs VV",
+    "Provincial - Play-offs ACFF",
+    "Third Amateur Division - Play-offs",
+    "Second Amateur Division - Play-offs "
+  ],
+  "Bhutan": [
+    "Bhutan Premier League",
+    "BFF President's Cup"
+  ],
+  "Bolivia": [
+    "Primera División",
+    "Copa Bolivia"
+  ],
+  "Bosnia and Herzegovina": [
+    "Premijer Liga",
+    "Kup Bosne i Hercegovine"
+  ],
+  "Botswana": [
+    "Botswana Premier League",
+    "FA Cup"
+  ],
+  "Brazil": [
+    "Campeonato Brasileiro Série A",
+    "Campeonato Brasileiro Série B",
+    "Campeonato Brasileiro Série C",
+    "Campeonato Brasileiro Série D"
+  ],
+  "Brunei": [
+    "Brunei Super League",
+    "Brunei FA Cup"
+  ],
+  "Bulgaria": [
+    "First Professional Football League",
+    "Bulgarian Cup"
+  ],
+  "Burkina Faso": [
+    "Burkinabé Premier League",
+    "Coupe du Faso"
+  ],
+  "Burundi": [
+    "Burundi Premier League",
+    "Burundian Cup"
+  ],
+  "Cambodia": [
+    "Cambodian Premier League",
+    "Hun Sen Cup"
+  ],
+  "Cameroon": [
+    "Elite One",
+    "Cameroonian Cup"
+  ],
+  "Canada": [
+    "Canadian Premier League",
+    "Canadian Championship"
+  ],
+  "Chile": [
+    "Primera División",
+    "Copa Chile"
+  ],
+  "China": [
+    "Chinese Super League",
+    "Chinese FA Cup"
+  ],
+  "Colombia": [
+    "Categoría Primera A",
+    "Copa Colombia"
+  ],
+  "Congo": [
+    "Ligue 1",
+    "Coupe du Congo"
+  ],
+  "Costa Rica": [
+    "Liga FPD",
+    "Torneo de Copa"
+  ],
+  "Croatia": [
+    "HNL",
+    "Croatian Football Cup"
+  ],
+  "Cyprus": [
+    "Cypriot First Division",
+    "Cypriot Cup"
+  ],
+  "Czechia": [
+    "Czech First League",
+    "Czech Cup"
+  ],
+  "DRC": [
+    "Linafoot",
+    "Coupe du Congo"
+  ],
+  "Denmark": [
+    "Danish Superliga",
+    "Danish Cup"
+  ],
+  "Dominican Republic": [
+    "Liga Dominicana de Fútbol",
+    "Copa Dominicana de Fútbol"
+  ],
+  "Ecuador": [
+    "Serie A",
+    "Copa Ecuador"
+  ],
+  "Egypt": [
+    "Egyptian Premier League",
+    "Egypt Cup"
+  ],
+  "El Salvador": [
+    "Primera Division",
+    "Copa Presidente"
+  ],
+  "Estonia": [
+    "Esiliiga A",
+    "Meistriliiga",
+    "Cup",
+    "Esiliiga B"
+  ],
+  "Ethiopia": [
+    "Premier League",
+    "Ethiopia Cup"
+  ],
+  "Finland": [
+    "Ykkönen",
+    "Veikkausliiga",
+    "Suomen Cup",
+    "Kakkonen - Lohko A",
+    "Kakkonen - Lohko B",
+    "Kakkonen - Lohko C",
+    "Kansallinen Liiga",
+    "Kakkosen Cup",
+    "League Cup",
+    "Ykköscup",
+    "Kakkonen - Play-offs",
+    "Ykkösliiga"
+  ],
+  "France": [
+    "Ligue 1",
+    "Ligue 2",
+    "National 1",
+    "Coupe de France",
+    "Coupe de la Ligue",
+    "National 2 - Group A",
+    "National 2 - Group B",
+    "National 2 - Group C",
+    "National 2 - Group D",
+    "Trophée des Champions",
+    "Feminine Division 1",
+    "National 3 - Group A",
+    "National 3 - Group B",
+    "National 3 - Group C",
+    "National 3 - Group D",
+    "National 3 - Group E",
+    "National 3 - Group F",
+    "National 3 - Group H",
+    "National 3 - Group I",
+    "National 3 - Group J",
+    "National 3 - Group K",
+    "National 3 - Group L",
+    "National 3 - Group M",
+    "National 3 - Group G"
+  ],
+  "Gabon": [
+    "Championnat D1"
+  ],
+  "Georgia": [
+    "Erovnuli Liga",
+    "Georgian Cup"
+  ],
+  "Germany": [
+    "Bundesliga",
+    "DFB-Pokal"
+  ],
+  "Ghana": [
+    "Ghana Premier League",
+    "Ghanaian FA Cup"
+  ],
+  "Greece": [
+    "Super League Greece",
+    "Greek Football Cup"
+  ],
+  "Guatemala": [
+    "Liga Nacional de Guatemala",
+    "Copa Nacional"
+  ],
+  "Guinea": [
+    "Ligue 1 Pro",
+    "Coupe Nationale de Guinée"
+  ],
+  "Haiti": [
+    "Ligue Haïtienne",
+    "Coupe d'Haïti"
+  ],
+  "Honduras": [
+    "Liga Nacional de Fútbol Profesional de Honduras",
+    "Copa Honduras"
+  ],
+  "Hungary": [
+    "NB I",
+    "NB II",
+    "NB III - Group East",
+    "NB III - Group West",
+    "NB III - Group Central",
+    "Magyar Kupa"
+  ],
+  "Iceland": [
+    "Besta deild karla",
+    "Icelandic Cup"
+  ],
+  "India": [
+    "Indian Super League",
+    "Super Cup"
+  ],
+  "Indonesia": [
+    "Liga 1",
+    "Piala Indonesia"
+  ],
+  "Iran": [
+    "Persian Gulf Pro League",
+    "Hazfi Cup"
+  ],
+  "Iraq": [
+    "Iraq Stars League",
+    "Iraq FA Cup"
+  ],
+  "Ireland": [
+    "League of Ireland Premier Division",
+    "FAI Cup"
+  ],
+  "Israel": [
+    "Israeli Premier League",
+    "Israel State Cup"
+  ],
+  "Italy": [
+    "Serie A",
+    "Coppa Italia"
+  ],
+  "Ivory Coast": [
+    "Ligue 1"
+  ],
+  "Jamaica": [
+    "Premier League"
+  ],
+  "Japan": [
+    "J3 League",
+    "Emperor Cup",
+    "J-League Cup",
+    "J1 League",
+    "J2/J3 League",
+    "Japan Football League",
+    "Super Cup",
+    "WE League"
+  ],
+  "Jordan": [
+    "League",
+    "Shield Cup",
+    "Super Cup",
+    "Cup"
+  ],
+  "Kazakhstan": [
+    "1. Division",
+    "Premier League",
+    "Cup",
+    "Super Cup"
+  ],
+  "Kenya": [
+    "FKF Premier League",
+    "Super League",
+    "Shield Cup",
+    "Super Cup"
+  ],
+  "Kuwait": [
+    "Premier League",
+    "Division 1",
+    "Super Cup",
+    "Emir Cup",
+    "Crown Prince Cup"
+  ],
+  "Kyrgyzstan": [
+    "Premier League"
+  ],
+  "Laos": [
+    "Lao League"
+  ],
+  "Latvia": [
+    "Virslīga",
+    "Latvian Football Cup"
+  ],
+  "Liberia": [
+    "Liberian First Division",
+    "Liberian FA Cup"
+  ],
+  "Libya": [
+    "Libyan Premier League",
+    "Libyan Cup"
+  ],
+  "Lithuania": [
+    "A Lyga",
+    "Lithuanian Football Cup"
+  ],
+  "Madagascar": [
+    "Pro League",
+    "Coupe de Madagascar"
+  ],
+  "Malawi": [
+    "Super League",
+    "FAM Cup"
+  ],
+  "Malaysia": [
+    "Malaysia Super League",
+    "Malaysia FA Cup"
+  ],
+  "Mali": [
+    "Malien Première Division",
+    "Malien Cup"
+  ],
+  "Malta": [
+    "Maltese Premier League",
+    "Maltese FA Trophy"
+  ],
+  "Mauritania": [
+    "Premier League"
+  ],
+  "Mauritius": [
+    "Mauritian League"
+  ],
+  "Mexico": [
+    "Liga MX",
+    "Liga de Expansión MX",
+    "Copa MX",
+    "Copa por México",
+    "Liga MX Femenil",
+    "Liga Premier Serie A",
+    "Campeón de Campeones",
+    "U20 League",
+    "Liga Premier Serie B",
+    "U23 League",
+    "Liga MX U21"
+  ],
+  "Moldova": [
+    "Super Liga",
+    "Liga 1",
+    "Cupa"
+  ],
+  "Mongolia": [
+    "Premier League",
+    "Super Cup"
+  ],
+  "Montenegro": [
+    "First League",
+    "Second League",
+    "Cup"
+  ],
+  "Morocco": [
+    "Botola Pro",
+    "Botola 2",
+    "Cup"
+  ],
+  "Mozambique": [
+    "Moçambola",
+    "Taça de Moçambique"
+  ],
+  "Myanmar": [
+    "National League"
+  ],
+  "Namibia": [
+    "Premier League"
+  ],
+  "Netherlands": [
+    "Eredivisie",
+    "KNVB Cup"
+  ],
+  "Nicaragua": [
+    "Liga Primera de Nicaragua",
+    "Copa Primera"
+  ],
+  "Nigeria": [
+    "Nigeria Premier Football League",
+    "Nigeria Federation Cup"
+  ],
+  "North Macedonia": [
+    "Macedonian First Football League",
+    "Macedonian Football Cup"
+  ],
+  "Norway": [
+    "Eliteserien",
+    "Norwegian Football Cup"
+  ],
+  "Oman": [
+    "Oman Professional League",
+    "Sultan Qaboos Cup"
+  ],
+  "Panama": [
+    "Liga Panameña de Fútbol",
+    "Copa Metropolitana"
+  ],
+  "Paraguay": [
+    "Primera División",
+    "Copa Paraguay"
+  ],
+  "Peru": [
+    "Liga 1",
+    "Copa Bicentenario"
+  ],
+  "Philippines": [
+    "Philippines Football League",
+    "Copa Paulino Alcantara"
+  ],
+  "Poland": [
+    "Ekstraklasa",
+    "Polish Cup"
+  ],
+  "Portugal": [
+    "Primeira Liga",
+    "Segunda Liga",
+    "Taça de Portugal",
+    "Super Cup",
+    "Taça da Liga",
+    "Campeonato de Portugal Prio - Group A",
+    "Campeonato de Portugal Prio - Group B",
+    "Campeonato de Portugal Prio - Group C",
+    "Campeonato de Portugal Prio - Group D",
+    "Campeonato de Portugal Prio - Group E",
+    "Campeonato de Portugal Prio - Group F",
+    "Campeonato de Portugal Prio - Group G",
+    "Campeonato de Portugal Prio - Group H",
+    "Liga Revelação U23",
+    "Taça Revelação U23",
+    "Liga 3",
+    "1a Divisão - Women",
+    "Campeonato de Portugal Prio - Promotion Round",
+    "Júniores U19"
+  ],
+  "Qatar": [
+    "Second Division",
+    "Stars League",
+    "QSL Cup",
+    "QFA Cup",
+    "Qatar Cup",
+    "Emir Cup"
+  ],
+  "Romania": [
+    "Liga I",
+    "Liga II",
+    "Supercupa",
+    "Cupa României",
+    "Liga 1 Feminin",
+    "Liga III - Serie 1",
+    "Liga III - Serie 2",
+    "Liga III - Serie 3",
+    "Liga III - Serie 4",
+    "Liga III - Serie 5",
+    "Liga III - Serie 6",
+    "Liga III - Serie 7",
+    "Liga III - Serie 8",
+    "Liga III - Serie 9",
+    "Liga III - Serie 10",
+    "Liga III - Play-offs"
+  ],
+  "Russia": [
+    "Premier League",
+    "First League",
+    "Cup",
+    "Youth Championship",
+    "Supreme Division Women",
+    "Second League - Group 3",
+    "Second League - Group 1",
+    "Second League - Group 2",
+    "Second League - Group 4",
+    "Super Cup",
+    "Second League A - Division A Gold",
+    "Second League A - Division A Silver",
+    "Second League A - Spring Season Gold",
+    "Second League A - Spring Season Silver",
+    "Second League A - Promotion Play-offs",
+    "Super Cup Women"
+  ],
+  "Rwanda": [
+    "National Soccer League"
+  ],
+  "Saudi Arabia": [
+    "Pro League",
+    "Division 1",
+    "Division 2",
+    "King's Cup",
+    "Crown Prince Cup",
+    "Super Cup",
+    "Premier League Women"
+  ],
+  "Senegal": [
+    "Ligue 1"
+  ],
+  "Serbia": [
+    "Super Liga",
+    "Prva Liga",
+    "Srpska Liga - Belgrade",
+    "Srpska Liga - Vojvodina",
+    "Srpska Liga - East",
+    "Srpska Liga - West",
+    "Cup"
+  ],
+  "Sierra Leone": [
+    "Sierra Leone National Premier League",
+    "Sierra Leonean FA Cup"
+  ],
+  "Singapore": [
+    "League Cup",
+    "Premier League",
+    "Cup"
+  ],
+  "Slovakia": [
+    "Slovak First Football League",
+    "Slovak Cup"
+  ],
+  "Slovenia": [
+    "Slovenian PrvaLiga",
+    "Slovenian Football Cup"
+  ],
+  "South Africa": [
+    "South African Premier Division",
+    "Nedbank Cup"
+  ],
+  "South Korea": [
+    "K League 1",
+    "Korean FA Cup"
+  ],
+  "Spain": [
+    "La Liga",
+    "Copa del Rey"
+  ],
+  "Sudan": [
+    "Sudan Premier League",
+    "Sudan Cup"
+  ],
+  "Sweden": [
+    "Allsvenskan",
+    "Svenska Cupen"
+  ],
+  "Switzerland": [
+    "Super League",
+    "Challenge League",
+    "1. Liga Promotion",
+    "Schweizer Cup",
+    "1. Liga Classic - Group 1",
+    "1. Liga Classic - Group 2",
+    "1. Liga Classic - Group 3",
+    "AXA Women’s Super League",
+    "2. Liga Interregional - Group 1",
+    "2. Liga Interregional - Group 2",
+    "2. Liga Interregional - Group 3",
+    "2. Liga Interregional - Group 4",
+    "2. Liga Interregional - Group 5",
+    "2. Liga Interregional - Group 6",
+    "1. Liga Classic - Play-offs",
+    "Erste Liga Cup"
+  ],
+  "Syria": [
+    "Premier League"
+  ],
+  "Tajikistan": [
+    "Vysshaya Liga"
+  ],
+  "Tanzania": [
+    "Ligi kuu Bara"
+  ],
+  "Thailand": [
+    "Thai League 2",
+    "Thai League 1",
+    "FA Cup",
+    "Thai Champions Cup",
+    "League Cup"
+  ],
+  "Togo": [
+    "Championnat National"
+  ],
+  "Trinidad and Tobago": [
+    "Pro League"
+  ],
+  "Tunisia": [
+    "Ligue 1",
+    "Cup",
+    "Ligue 2",
+    "Super Cup"
+  ],
+  "Turkey": [
+    "Süper Lig",
+    "1. Lig",
+    "2. Lig",
+    "Türkiye Kupası",
+    "3. Lig - Group 1",
+    "3. Lig - Group 2",
+    "3. Lig - Group 3",
+    "Super Cup",
+    "3. Lig - Play-offs",
+    "3. Lig - Group 4"
+  ],
+  "Turkmenistan": [
+    "Ýokary Liga",
+    "Youth League"
+  ],
+  "Uganda": [
+    "Uganda Premier League",
+    "Uganda Cup"
+  ],
+  "Ukraine": [
+    "Ukrainian Premier League",
+    "Ukrainian Cup"
+  ],
+  "United Arab Emirates": [
+    "UAE Pro League",
+    "UAE President's Cup"
+  ],
+  "United Kingdom": [
+    "Premier League",
+    "Championship",
+    "League One",
+    "League Two"
+  ],
+  "United States": [
+    "Major League Soccer",
+    "USL Championship",
+    "MSL Next Pro",
+    "USL League One"
+  ],
+  "Uruguay": [
+    "Uruguayan Primera División",
+    "Copa Uruguay"
+  ],
+  "Uzbekistan": [
+    "Uzbekistan Super League",
+    "Uzbekistan Cup"
+  ],
+  "Venezuela": [
+    "Venezuelan Primera División",
+    "Copa Venezuela"
+  ],
+  "Vietnam": [
+    "V.League 1",
+    "Vietnamese National Cup"
+  ],
+  "Zambia": [
+    "Zambia Super League",
+    "ABSA Cup"
+  ],
+  "Zimbabwe": [
+    "Zimbabwe Premier Soccer League",
+    "Cup of Zimbabwe"
+  ]
+}
